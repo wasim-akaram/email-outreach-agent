@@ -1,4 +1,4 @@
-# Camera Outreach Agent
+# Email Outreach Agent
 
 A Python application for generating, reviewing, sending, and tracking emails. It uses Groq for draft generation, Gmail for sending and reply monitoring, SQLite for outreach history, and Streamlit for the review dashboard.
 
